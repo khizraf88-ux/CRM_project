@@ -1,23 +1,23 @@
 # CRM Project
 
-A modern customer relationship management application built with PHP, MySQL, React, and Vite. It provides a simple dashboard for managing customers, adding new leads, editing records, and logging in securely.
+A full-stack Customer Relationship Management application built with PHP, MySQL, React, and Vite. This project provides a simple yet polished dashboard for managing customer records, adding new leads, updating information, and viewing CRM statistics.
 
-## Features
+## ✨ Features
 
-- User authentication with a demo admin account
-- Dashboard overview with customer statistics
-- Customer listing with search and status filtering
-- Add, edit, and delete customer records
-- Clean and responsive UI built with React
+- Secure login flow with a demo admin account
+- Dashboard with summary statistics for customers
+- Customer list with search and status filtering
+- Create, update, and delete customer records
+- Responsive React UI with modern styling
 - PHP backend with MySQL database integration
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - Frontend: React, Vite, React Router, Axios
 - Backend: PHP, PDO, MySQL
 - Database: MySQL
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 crm-project/
@@ -33,7 +33,7 @@ crm-project/
 └── README.md
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 ### 1. Database Setup
 
@@ -73,18 +73,18 @@ Then open:
 
 - http://localhost:5173
 
-## Demo Login
+## 🔐 Demo Login
 
 Use these credentials to test the app:
 
 - Email: admin@crm.com
 - Password: admin123
 
-## Notes
+## ⚠️ Notes
 
 - The backend uses the database name `crm_db` and the default MySQL credentials in [backend/config/db.php](backend/config/db.php).
 - If your local MySQL credentials differ, update the values in the configuration file.
 
-## License
+## 📄 License
 
-This project is open for learning and personal development purposes.
+This project is intended for learning and personal development purposes.
