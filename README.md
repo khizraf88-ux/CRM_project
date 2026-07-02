@@ -147,6 +147,6 @@ Enter the following credentials on the login screen to access the full dashboard
 ---
 
 ## 👤 Author
-- **Mery Ashraf**
-- GitHub: [@meryashraf](https://github.com/meryashraf)
-- Website: [meryashraf.github.io](https://meryashraf.github.io)
+- **Khizra Fatima**
+- GitHub: [@khizraf88-ux](https://github.com/khizraf88-ux)
+- Portfolio: https://khizraf88.github.io
