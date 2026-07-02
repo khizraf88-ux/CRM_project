@@ -146,6 +146,14 @@ Enter the following credentials on the login screen to access the full dashboard
 
 ---
 
+## About This Project
+
+This project was developed as part of my React learning journey. It helped me practice component-based architecture, routing, reusable UI components, form handling, responsive design, and Git/GitHub workflow.
+
+My goal is to continue improving this CRM by adding advanced features such as lead management, analytics, authentication, task management, and reports.
+
+---
+
 ## 👤 Author
 - **Khizra Fatima**
 - GitHub: [@khizraf88-ux](https://github.com/khizraf88-ux)
